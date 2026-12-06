@@ -15,6 +15,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
@@ -34,12 +35,12 @@
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zxctako25&show_icons=true&hide_title=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&text_color=C9D1D9&icon_color=58A6FF&ring_color=58A6FF&border_radius=16" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zxctako25&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&border_radius=16" height="180" />
+  <img height="180" alt="GitHub Stats" src="https://github-readme-stats-fast.vercel.app/api?username=zxctako25&show_icons=true&hide_title=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&text_color=C9D1D9&icon_color=58A6FF&ring_color=58A6FF&border_radius=16" />
+  <img height="180" alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=zxctako25&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&border_radius=16" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zxctako25&layout=donut&hide_title=true&hide_border=true&bg_color=0D1117&text_color=C9D1D9&langs_count=6&border_radius=16" height="180" />
+  <img height="180" alt="Top Languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=zxctako25&layout=donut&hide_title=true&hide_border=true&bg_color=0D1117&text_color=C9D1D9&langs_count=6&border_radius=16" />
 </p>
 
 ---
